@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "obsidian": {
+      "command": "/path/to/obsidian-mcp/.venv/bin/python",
+      "args": ["-m", "obsidian_mcp"],
+      "env": {
+        "OBSIDIAN_VAULT_PATH": "/path/to/your/obsidian/vault"
+      }
+    }
+  }
+}
